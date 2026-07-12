@@ -53,12 +53,11 @@ I'm a **Software Engineer** focused on designing and building **resilient, fault
 
 ---
 
-## 📊 GitHub Stats
+## 📊 Stats
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shivam261&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivam261&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+username=shivam261&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <img height="165" src="https://leetcard.jacoblin.cool/shivam1705of?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
 
