@@ -41,6 +41,11 @@ I'm a **Software Engineer** focused on designing and building **resilient, fault
 
 ### 🐍 Languages & Frameworks
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -52,8 +57,8 @@ I'm a **Software Engineer** focused on designing and building **resilient, fault
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shivam261&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivam261&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <img height="165" src="https://leetcard.jacoblin.cool/shivam1705of?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
 
@@ -65,10 +70,10 @@ I'm a **Software Engineer** focused on designing and building **resilient, fault
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| ⚡ [Project One](https://github.com/YOUR_USERNAME/project-one) | Event-driven serverless pipeline with retry & dead-letter handling for fault tolerance | Lambda, SQS, SNS, Python |
-| 📡 [Project Two](https://github.com/YOUR_USERNAME/project-two) | Real-time streaming data processor built for high throughput and horizontal scaling | Kinesis Data Streams, Lambda |
-| 🔗 [Project Three](https://github.com/YOUR_USERNAME/project-three) | LangChain-powered LLM app | Python, LangChain, FastAPI |
-| 🐳 [Project Four](https://github.com/YOUR_USERNAME/project-four) | Containerized microservices with distributed tracing and automated CI/CD deployment | ECS, X-Ray, CI/CD |
+| ⚡ [Project One](https://github.com/shivam261/project-one) | Event-driven serverless pipeline with retry & dead-letter handling for fault tolerance | Lambda, SQS, SNS, Python |
+| 📡 [Project Two](https://github.com/shivam261/project-two) | Real-time streaming data processor built for high throughput and horizontal scaling | Kinesis Data Streams, Lambda |
+| 🔗 [Project Three](https://github.com/shivam261/project-three) | LangChain-powered LLM app | Python, LangChain, FastAPI |
+| 🐳 [Project Four](https://github.com/shivam261/project-four) | Containerized microservices with distributed tracing and automated CI/CD deployment | ECS, X-Ray, CI/CD |
 
 ---
 
@@ -76,10 +81,9 @@ I'm a **Software Engineer** focused on designing and building **resilient, fault
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/iamtripathi)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivam1705of@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/shivam1705of)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/YOUR_HANDLE)
 
 </div>
 
@@ -87,7 +91,7 @@ I'm a **Software Engineer** focused on designing and building **resilient, fault
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=00D9FF&style=for-the-badge" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=shivam261&color=00D9FF&style=for-the-badge" alt="Profile Views" />
 
 ⭐️ *"Designed to fail gracefully, built to scale."* ⭐️
 
