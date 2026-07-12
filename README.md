@@ -61,16 +61,7 @@ I'm a **Software Engineer** focused on designing and building **resilient, fault
 
 </div>
 
----
 
-## 🏗️ Featured Projects
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| ⚡ [Project One](https://github.com/shivam261/project-one) | Event-driven serverless pipeline with retry & dead-letter handling for fault tolerance | Lambda, SQS, SNS, Python |
-| 📡 [Project Two](https://github.com/shivam261/project-two) | Real-time streaming data processor built for high throughput and horizontal scaling | Kinesis Data Streams, Lambda |
-| 🔗 [Project Three](https://github.com/shivam261/project-three) | LangChain-powered LLM app | Python, LangChain, FastAPI |
-| 🐳 [Project Four](https://github.com/shivam261/project-four) | Containerized microservices with distributed tracing and automated CI/CD deployment | ECS, X-Ray, CI/CD |
 
 ---
 
